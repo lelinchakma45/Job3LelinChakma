@@ -66,3 +66,7 @@ dependencies {
     implementation("androidx.fragment:fragment-ktx:$fragment_version")
     debugImplementation("androidx.fragment:fragment-testing:$fragment_version")
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named("preBuild") { dependsOn(rootProject.tasks.named("startApi")) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
